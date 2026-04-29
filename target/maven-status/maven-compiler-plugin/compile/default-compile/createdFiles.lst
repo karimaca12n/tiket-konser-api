@@ -1,0 +1,5 @@
+com\konser\tiket\TiketKonserApiApplication.class
+com\konser\tiket\controller\TiketController.class
+com\konser\tiket\service\TiketService.class
+com\konser\tiket\repository\TiketRepository.class
+com\konser\tiket\model\Tiket.class
